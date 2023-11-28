@@ -22,12 +22,19 @@ Readings: Network scanning with NMAP
 ## List and describe the ports used for the following:
 
 -- Telnet: Telecommunication network protocol, 23 is used with no encryption
+
 -- SSH: a more secure protocol that uses 22 which provides a more secure transmission.
+
 -- DNS: Domain name system, uses port 53 and converts the name of a website to its ip address.
+
 -- SMTP: Simple mail transfer protocol, uses port 25. If encrypted probably uses port 587.
+
 -- HTTP: Hypertest transfer protocol, which uses port 80 as default. It is used my websites.
+
 -- HTTPS: Hypertext transfer protocol secure, over port 443. Used by most web servers.
+
 -- RDP: Remote desktop protocol which uses port 3389 most times.
+
 -- Ping: Uses ICMP to test the reachability of a IP. The Ping command does not utilize ports the way the rest of these do. It sends packets directly to the IP.
 
 ## Things I want to know more about:
